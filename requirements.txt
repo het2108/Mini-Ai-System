@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+numpy
+faiss-cpu
+sentence-transformers
+anthropic
+pydantic
+python-dotenv 
+groq
+pandas
