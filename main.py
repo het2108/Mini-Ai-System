@@ -245,9 +245,6 @@ Question:
         return f"LLM Error: {str(e)}"
 
   
-# ─────────────────────────────────────────────
-# 6. FASTAPI APPLICATION
-# ─────────────────────────────────────────────
 
 app = FastAPI(title="Mini AI Assistant", version="1.0.0")
 
